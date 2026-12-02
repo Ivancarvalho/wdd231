@@ -1,0 +1,209 @@
+:root {
+    --primary-color: #3E1F14;
+    --accent-color: #8C4A12;
+    --bg-color: #FDF8F5;
+    --card-bg: #FFFFFF;
+    --text-color: #1E110B;
+    --border-color: #E2D5CE;
+    --heading-font: 'Playfair Display', Georgia, serif;
+    --body-font: 'Roboto', Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--body-font);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 2rem 1rem;
+    border-bottom: 4px solid var(--accent-color);
+}
+
+header h1 {
+    font-family: var(--heading-font);
+    font-size: 1.9rem;
+    margin-bottom: 0.4rem;
+}
+
+.subtitle {
+    font-size: 1rem;
+    opacity: 0.95;
+}
+
+main {
+    flex: 1;
+    max-width: 1000px;
+    width: 100%;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.plan-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 6px rgba(62, 31, 20, 0.06);
+}
+
+.plan-card h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 0.4rem;
+    margin-bottom: 1rem;
+}
+
+.plan-card p {
+    margin-bottom: 0.8rem;
+}
+
+.plan-card ul {
+    margin-left: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+code {
+    background-color: var(--bg-color);
+    padding: 0.15rem 0.4rem;
+    border-radius: 4px;
+    border: 1px solid var(--border-color);
+    font-size: 0.95rem;
+}
+
+/* Amostras de Cores */
+.color-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.color-swatch {
+    padding: 1.1rem;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+}
+
+.color-swatch h3 {
+    font-family: var(--heading-font);
+    margin-bottom: 0.4rem;
+    font-size: 1.15rem;
+}
+
+.primary-swatch {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+}
+
+.primary-swatch code {
+    color: var(--text-color);
+}
+
+.accent-swatch {
+    background-color: var(--accent-color);
+    color: #FFFFFF;
+}
+
+.accent-swatch code {
+    color: var(--text-color);
+}
+
+.bg-swatch {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.text-swatch {
+    background-color: var(--text-color);
+    color: #FFFFFF;
+}
+
+.text-swatch code {
+    color: var(--text-color);
+}
+
+/* Amostras Tipográficas */
+.font-heading-sample {
+    font-family: var(--heading-font);
+    color: var(--accent-color);
+    font-size: 1.1rem;
+}
+
+.font-body-sample {
+    font-family: var(--body-font);
+    color: var(--primary-color);
+}
+
+/* Wireframes */
+.wireframe-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.wireframe-box {
+    background-color: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 1rem;
+    text-align: center;
+}
+
+.wireframe-box img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #999999;
+    background-color: #FFFFFF;
+}
+
+.wireframe-box figcaption {
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+    color: var(--text-color);
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: auto;
+    font-size: 0.9rem;
+}
+
+@media screen and (min-width: 768px) {
+    header h1 {
+        font-size: 2.3rem;
+    }
+
+    .color-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .wireframe-grid {
+        grid-template-columns: 1fr 2fr;
+        align-items: start;
+    }
+}
