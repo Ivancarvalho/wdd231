@@ -1,7 +1,7 @@
 :root {
     --primary-color: #1b4332;
     --secondary-color: #2d6a4f;
-    --accent-color: #b45309;
+    --accent-color: #92400e;
     --bg-color: #f8f9fa;
     --text-color: #212529;
     --card-bg: #ffffff;
@@ -626,7 +626,7 @@ footer {
    Página Sobre (localStorage, Panorama e Áreas de Grade Nomeadas)
    ========================================================= */
 .visit-banner {
-    background-color: var(--secondary-color);
+    background-color: var(--primary-color);
     color: #ffffff;
     padding: 0.85rem 1rem;
     border-radius: 6px;
@@ -638,7 +638,7 @@ footer {
 }
 
 #close-visit-btn {
-    background-color: var(--secondary-color);
+    background-color: var(--primary-color);
     border: 1px solid rgba(255, 255, 255, 0.5);
     color: #ffffff;
     padding: 0.2rem 0.55rem;
