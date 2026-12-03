@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Confira o resumo da sua solicitação de orçamento enviada à The Brownie Confeitaria Artesanal.">
+    <meta name="author" content="Ivan Luis Freitas de Carvalho">
+
+    <meta property="og:title" content="Resumo da solicitação | The Brownie Confeitaria">
+    <meta property="og:description" content="Resumo do pedido de orçamento enviado pelo formulário de encomendas.">
+    <meta property="og:image" content="https://ivancarvalho.github.io/wdd231/final/imagens/caixa-presente.webp">
+    <meta property="og:url" content="https://ivancarvalho.github.io/wdd231/final/confirmacao.html">
+    <meta property="og:type" content="website">
+
+    <title>The Brownie | Resumo da Solicitação</title>
+
+    <link rel="icon" href="imagens/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos/base.css">
+    <link rel="stylesheet" href="estilos/grandes.css">
+
+    <script type="module" src="scripts/confirmacao.js"></script>
+</head>
+<body>
+    <header>
+        <a class="brand-box" href="index.html">
+            <img class="brand-logo" src="imagens/logo-the-brownie.svg" alt="Logotipo" width="64" height="64">
+            <span class="brand-text">
+                <span class="brand-title">The Brownie</span>
+                <span class="brand-subtitle">Confeitaria Artesanal</span>
+            </span>
+        </a>
+        <button type="button" id="menu-btn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="nav-menu">☰</button>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="encomendas.html" class="active">Encomendas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Solicitação registrada!</h1>
+        <p id="confirmation-text" class="page-intro">Confira abaixo as informações enviadas no formulário.</p>
+
+        <div class="two-columns">
+            <section class="panel">
+                <h2 class="section-title">Resumo do pedido</h2>
+                <dl id="order-summary" class="summary-list"></dl>
+                <a href="encomendas.html" class="cta-btn">Voltar às encomendas</a>
+            </section>
+
+            <aside class="panel">
+                <h2 class="section-title">Próximos passos</h2>
+                <ol class="steps-list">
+                    <li>Analisamos a quantidade, a data e os sabores pedidos.</li>
+                    <li>Retornamos por WhatsApp ou e-mail com valores e opções de entrega.</li>
+                    <li>A produção começa depois da sua confirmação.</li>
+                </ol>
+                <p><a href="catalogo.html">Ver o catálogo de sabores</a></p>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <p><strong>The Brownie — Confeitaria Artesanal</strong></p>
+                <p>Aparecida de Goiânia e Goiânia, GO</p>
+                <p>contato@thebrowniegoiania.com.br</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="https://youtu.be/SEU_VIDEO_AQUI" target="_blank" rel="noopener">Vídeo do projeto</a></li>
+                <li><a href="atribuicoes.html">Atribuições</a></li>
+                <li><a href="https://ivancarvalho.github.io/wdd231/">Portfólio WDD 231</a></li>
+            </ul>
+            <div class="footer-meta">
+                <p>&copy; <span id="currentyear"></span> Ivan Luis Freitas de Carvalho</p>
+                <p id="ultima-modificacao"></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo da The Brownie com 15 opções artesanais: sabores tradicionais, linha zero açúcar e sem glúten, kits para presente e displays de atacado.">
+    <meta name="author" content="Ivan Luis Freitas de Carvalho">
+
+    <meta property="og:title" content="Catálogo de sabores e kits | The Brownie">
+    <meta property="og:description" content="Filtre por linha tradicional, zero restrições ou kits para atacado e salve seus sabores favoritos.">
+    <meta property="og:image" content="https://ivancarvalho.github.io/wdd231/final/imagens/brownie-tradicional.webp">
+    <meta property="og:url" content="https://ivancarvalho.github.io/wdd231/final/catalogo.html">
+    <meta property="og:type" content="website">
+
+    <title>The Brownie | Catálogo de Sabores e Kits</title>
+
+    <link rel="icon" href="imagens/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos/base.css">
+    <link rel="stylesheet" href="estilos/grandes.css">
+
+    <script type="module" src="scripts/catalogo.js"></script>
+</head>
+<body>
+    <header>
+        <a class="brand-box" href="index.html">
+            <img class="brand-logo" src="imagens/logo-the-brownie.svg" alt="Logotipo" width="64" height="64">
+            <span class="brand-text">
+                <span class="brand-title">The Brownie</span>
+                <span class="brand-subtitle">Confeitaria Artesanal</span>
+            </span>
+        </a>
+        <button type="button" id="menu-btn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="nav-menu">☰</button>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html" class="active" aria-current="page">Catálogo</a></li>
+                <li><a href="encomendas.html">Encomendas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Catálogo de sabores e kits</h1>
+        <p class="page-intro">São 15 opções artesanais. Toque em Favorito para guardar seus sabores neste navegador ou veja os detalhes para consultar ingredientes e informações nutricionais.</p>
+
+        <div class="filter-bar" role="group" aria-label="Filtrar produtos por categoria">
+            <button type="button" class="filter-btn" data-filter="todos" aria-pressed="true">Todos <span class="filter-count"></span></button>
+            <button type="button" class="filter-btn" data-filter="Tradicional" aria-pressed="false">Tradicional <span class="filter-count"></span></button>
+            <button type="button" class="filter-btn" data-filter="Zero Restrições" aria-pressed="false">Zero Restrições <span class="filter-count"></span></button>
+            <button type="button" class="filter-btn" data-filter="Kits e Atacado" aria-pressed="false">Kits e Atacado <span class="filter-count"></span></button>
+            <button type="button" class="filter-btn" data-filter="favoritos" aria-pressed="false">Favoritos <span class="filter-count"></span></button>
+        </div>
+
+        <section>
+            <h2 class="visually-hidden">Produtos</h2>
+            <p id="catalog-status" class="catalog-status" aria-live="polite">Carregando catálogo...</p>
+            <div id="catalog-grid" class="products-grid catalog-grid"></div>
+        </section>
+
+        <dialog id="product-modal" class="app-modal" aria-labelledby="modal-nome">
+            <div class="modal-body">
+                <button type="button" id="close-modal-btn" class="solid-btn">Fechar</button>
+                <h2 id="modal-nome">Detalhes do produto</h2>
+                <p id="modal-linha" class="badge"></p>
+                <p id="modal-descricao"></p>
+                <dl class="modal-specs">
+                    <div><dt>Preço</dt><dd id="modal-preco"></dd></div>
+                    <div><dt>Peso líquido</dt><dd id="modal-peso"></dd></div>
+                    <div><dt>Valor energético</dt><dd id="modal-calorias"></dd></div>
+                    <div><dt>Proteínas</dt><dd id="modal-proteina"></dd></div>
+                    <div><dt>Validade</dt><dd id="modal-validade"></dd></div>
+                </dl>
+                <p><strong>Ingredientes:</strong> <span id="modal-ingredientes"></span></p>
+            </div>
+        </dialog>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <p><strong>The Brownie — Confeitaria Artesanal</strong></p>
+                <p>Aparecida de Goiânia e Goiânia, GO</p>
+                <p>contato@thebrowniegoiania.com.br</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="https://youtu.be/SEU_VIDEO_AQUI" target="_blank" rel="noopener">Vídeo do projeto</a></li>
+                <li><a href="atribuicoes.html">Atribuições</a></li>
+                <li><a href="https://ivancarvalho.github.io/wdd231/">Portfólio WDD 231</a></li>
+            </ul>
+            <div class="footer-meta">
+                <p>&copy; <span id="currentyear"></span> Ivan Luis Freitas de Carvalho</p>
+                <p id="ultima-modificacao"></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

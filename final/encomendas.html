@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solicite orçamento de brownies para eventos, presentes corporativos, kits de degustação e fornecimento no atacado para cafeterias e cantinas.">
+    <meta name="author" content="Ivan Luis Freitas de Carvalho">
+
+    <meta property="og:title" content="Encomendas, eventos e atacado | The Brownie">
+    <meta property="og:description" content="Peça kits de degustação ou solicite um orçamento para eventos e revenda.">
+    <meta property="og:image" content="https://ivancarvalho.github.io/wdd231/final/imagens/display-atacado.webp">
+    <meta property="og:url" content="https://ivancarvalho.github.io/wdd231/final/encomendas.html">
+    <meta property="og:type" content="website">
+
+    <title>The Brownie | Encomendas e Atacado</title>
+
+    <link rel="icon" href="imagens/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos/base.css">
+    <link rel="stylesheet" href="estilos/grandes.css">
+
+    <script type="module" src="scripts/encomendas.js"></script>
+</head>
+<body>
+    <header>
+        <a class="brand-box" href="index.html">
+            <img class="brand-logo" src="imagens/logo-the-brownie.svg" alt="Logotipo" width="64" height="64">
+            <span class="brand-text">
+                <span class="brand-title">The Brownie</span>
+                <span class="brand-subtitle">Confeitaria Artesanal</span>
+            </span>
+        </a>
+        <button type="button" id="menu-btn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="nav-menu">☰</button>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="encomendas.html" class="active" aria-current="page">Encomendas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Encomendas, eventos e atacado</h1>
+        <p class="page-intro">Preencha o formulário para pedir um orçamento. Os campos marcados com * são obrigatórios.</p>
+
+        <div class="two-columns">
+            <section class="panel">
+                <h2 class="section-title">Solicitar orçamento</h2>
+                <form id="order-form" class="order-form" method="get" action="confirmacao.html">
+                    <label>
+                        Nome completo *
+                        <input type="text" name="cliente" autocomplete="name" required>
+                    </label>
+
+                    <label>
+                        E-mail *
+                        <input type="email" name="email" autocomplete="email" placeholder="voce@empresa.com.br" required>
+                    </label>
+
+                    <label>
+                        WhatsApp / telefone com DDD *
+                        <input type="tel" name="telefone" autocomplete="tel" placeholder="(62) 99999-9999" pattern="[0-9\(\)\+\- ]{10,20}" title="Informe de 10 a 20 caracteres, com DDD" required>
+                    </label>
+
+                    <label>
+                        Modalidade do pedido *
+                        <select name="modalidade" required>
+                            <option value="" disabled selected>Selecione uma opção</option>
+                            <option value="Atacado ou revenda (display com 20 unidades)">Atacado ou revenda (display com 20 unidades)</option>
+                            <option value="Kit degustação para lojistas">Kit degustação para lojistas</option>
+                            <option value="Eventos e festas">Eventos e festas</option>
+                            <option value="Presentes corporativos">Presentes corporativos</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Quantidade estimada de unidades *
+                        <input type="number" name="quantidade" min="6" max="1000" value="20" required>
+                    </label>
+
+                    <label>
+                        Data desejada de entrega *
+                        <input type="date" name="dataEntrega" required>
+                    </label>
+
+                    <label>
+                        Observações e sabores preferidos
+                        <textarea name="observacoes" rows="4" placeholder="Ex.: metade tradicional e metade zero restrições"></textarea>
+                    </label>
+
+                    <input type="hidden" name="registradoEm">
+
+                    <button type="submit" class="cta-btn">Enviar solicitação</button>
+                </form>
+            </section>
+
+            <aside class="panel">
+                <h2 class="section-title">Condições de fornecimento</h2>
+                <div class="info-block">
+                    <h3>Pontos de venda e cantinas</h3>
+                    <p>Entregamos expositores com 20 unidades embaladas individualmente e com validade no rótulo, em toda a Grande Goiânia.</p>
+                </div>
+                <div class="info-block">
+                    <h3>Prazos de produção</h3>
+                    <p>Pedidos de até 40 unidades ficam prontos em 24 horas. Encomendas maiores pedem antecedência mínima de 3 dias úteis.</p>
+                </div>
+                <div class="info-block">
+                    <h3>Linha Zero Restrições</h3>
+                    <p>Os sabores sem glúten, sem lactose e zero açúcar são preparados com utensílios higienizados e separados.</p>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <p><strong>The Brownie — Confeitaria Artesanal</strong></p>
+                <p>Aparecida de Goiânia e Goiânia, GO</p>
+                <p>contato@thebrowniegoiania.com.br</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="https://youtu.be/SEU_VIDEO_AQUI" target="_blank" rel="noopener">Vídeo do projeto</a></li>
+                <li><a href="atribuicoes.html">Atribuições</a></li>
+                <li><a href="https://ivancarvalho.github.io/wdd231/">Portfólio WDD 231</a></li>
+            </ul>
+            <div class="footer-meta">
+                <p>&copy; <span id="currentyear"></span> Ivan Luis Freitas de Carvalho</p>
+                <p id="ultima-modificacao"></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

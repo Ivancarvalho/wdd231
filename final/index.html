@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Brownies artesanais em Goiânia e Aparecida: linha tradicional, opções zero açúcar e sem glúten, kits para presente e atacado para o seu negócio.">
+    <meta name="author" content="Ivan Luis Freitas de Carvalho">
+
+    <meta property="og:title" content="The Brownie | Confeitaria Artesanal em Goiânia">
+    <meta property="og:description" content="Brownies artesanais, opções sem glúten e zero açúcar e fornecimento para eventos e cantinas.">
+    <meta property="og:image" content="https://ivancarvalho.github.io/wdd231/final/imagens/hero-brownies.webp">
+    <meta property="og:url" content="https://ivancarvalho.github.io/wdd231/final/index.html">
+    <meta property="og:type" content="website">
+
+    <title>The Brownie | Confeitaria Artesanal — Início</title>
+
+    <link rel="icon" href="imagens/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos/base.css">
+    <link rel="stylesheet" href="estilos/grandes.css">
+
+    <script type="module" src="scripts/inicio.js"></script>
+</head>
+<body>
+    <header>
+        <a class="brand-box" href="index.html">
+            <img class="brand-logo" src="imagens/logo-the-brownie.svg" alt="Logotipo" width="64" height="64">
+            <span class="brand-text">
+                <span class="brand-title">The Brownie</span>
+                <span class="brand-subtitle">Confeitaria Artesanal</span>
+            </span>
+        </a>
+        <button type="button" id="menu-btn" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="nav-menu">☰</button>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="index.html" class="active" aria-current="page">Início</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="encomendas.html">Encomendas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="imagens/hero-brownies.webp" alt="Foto ilustrativa: casquinha crocante de brownie de chocolate vista de perto" width="1200" height="520" fetchpriority="high">
+            <div class="hero-content">
+                <h1>Sabor artesanal em cada fatia</h1>
+                <p>Produção fresca em pequenos lotes com chocolate nobre, opções para quem tem restrições alimentares e atendimento para eventos e revenda.</p>
+                <a href="catalogo.html" class="cta-btn">Ver catálogo</a>
+            </div>
+        </section>
+
+        <section class="page-section">
+            <h2 class="section-title">Nossos pilares de produção</h2>
+            <div class="pillars-grid">
+                <article class="panel pillar-card">
+                    <h3>Chocolate nobre</h3>
+                    <p>Receitas com cacau 50%, casquinha crocante por fora e interior denso e úmido, sem conservantes artificiais.</p>
+                </article>
+                <article class="panel pillar-card">
+                    <h3>Linha Zero Restrições</h3>
+                    <p>Opções sem glúten, sem lactose e sem açúcar, adoçadas com xilitol ou eritritol e preparadas com chocolate 70%.</p>
+                </article>
+                <article class="panel pillar-card">
+                    <h3>Atacado e eventos</h3>
+                    <p>Expositores prontos para cantinas e cafeterias e kits para festas e eventos corporativos.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="page-section">
+            <div class="section-header section-title">
+                <h2>Destaques da semana</h2>
+                <a href="catalogo.html" class="text-link">Ver os 15 itens do catálogo</a>
+            </div>
+            <div id="featured-grid" class="products-grid featured-grid">
+                <p class="grid-message">Carregando destaques...</p>
+            </div>
+        </section>
+
+        <section class="wholesale-banner">
+            <div>
+                <h2>Quer revender The Brownie?</h2>
+                <p>Fornecemos displays com 20 unidades e kits de degustação para cantinas, universidades e cafeterias de Goiânia e Aparecida de Goiânia.</p>
+            </div>
+            <a href="encomendas.html" class="cta-btn">Solicitar orçamento</a>
+        </section>
+
+        <dialog id="product-modal" class="app-modal" aria-labelledby="modal-nome">
+            <div class="modal-body">
+                <button type="button" id="close-modal-btn" class="solid-btn">Fechar</button>
+                <h2 id="modal-nome">Detalhes do produto</h2>
+                <p id="modal-linha" class="badge"></p>
+                <p id="modal-descricao"></p>
+                <dl class="modal-specs">
+                    <div><dt>Preço</dt><dd id="modal-preco"></dd></div>
+                    <div><dt>Peso líquido</dt><dd id="modal-peso"></dd></div>
+                    <div><dt>Valor energético</dt><dd id="modal-calorias"></dd></div>
+                    <div><dt>Proteínas</dt><dd id="modal-proteina"></dd></div>
+                    <div><dt>Validade</dt><dd id="modal-validade"></dd></div>
+                </dl>
+                <p><strong>Ingredientes:</strong> <span id="modal-ingredientes"></span></p>
+            </div>
+        </dialog>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <p><strong>The Brownie — Confeitaria Artesanal</strong></p>
+                <p>Aparecida de Goiânia e Goiânia, GO</p>
+                <p>contato@thebrowniegoiania.com.br</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="https://youtu.be/SEU_VIDEO_AQUI" target="_blank" rel="noopener">Vídeo do projeto</a></li>
+                <li><a href="atribuicoes.html">Atribuições</a></li>
+                <li><a href="https://ivancarvalho.github.io/wdd231/">Portfólio WDD 231</a></li>
+            </ul>
+            <div class="footer-meta">
+                <p>&copy; <span id="currentyear"></span> Ivan Luis Freitas de Carvalho</p>
+                <p id="ultima-modificacao"></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
