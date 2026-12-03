@@ -232,6 +232,7 @@ main {
     overflow: hidden;
     border-radius: 10px;
     background-color: var(--primary-color);
+    color: var(--light-text-color);
 }
 
 .hero img {
@@ -252,7 +253,6 @@ main {
     gap: 0.75rem;
     width: 100%;
     padding: 1.5rem 1rem;
-    color: var(--light-text-color);
     text-align: center;
 }
 
