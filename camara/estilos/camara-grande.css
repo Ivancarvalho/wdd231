@@ -57,3 +57,75 @@
         align-items: start;
     }
 }
+
+/* Página Sobre: cartões em pé e efeito hover (fora da visualização móvel) */
+@media screen and (min-width: 641px) {
+    .place-card {
+        grid-template-rows: auto auto auto 1fr auto;
+        grid-template-areas:
+            "photo"
+            "title"
+            "desc"
+            "addr"
+            "btn";
+    }
+
+    .place-card img {
+        transition: transform 0.35s ease, filter 0.35s ease;
+    }
+
+    .place-card img:hover {
+        transform: scale(1.05);
+        filter: brightness(1.08) contrast(1.05);
+    }
+}
+
+/* Página Sobre: layout médio (641px a 1024px), primeiro e último cartão em destaque */
+@media screen and (min-width: 641px) and (max-width: 1024px) {
+    .places-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "card1 card1"
+            "card2 card3"
+            "card4 card5"
+            "card6 card7"
+            "card8 card8";
+    }
+
+    .places-grid .card-1,
+    .places-grid .card-8 {
+        grid-template-columns: 300px minmax(0, 1fr);
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "photo title"
+            "photo desc"
+            "photo addr"
+            "photo btn";
+        column-gap: 1.25rem;
+    }
+}
+
+/* Página Sobre: layout grande (1025px em diante), mosaico de 3 colunas */
+@media screen and (min-width: 1025px) {
+    .places-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-areas:
+            "card1 card1 card2"
+            "card3 card4 card5"
+            "card6 card7 card7"
+            "card8 card8 card8";
+    }
+
+    .places-grid .card-1,
+    .places-grid .card-7,
+    .places-grid .card-8 {
+        grid-template-columns: 300px minmax(0, 1fr);
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "photo title"
+            "photo desc"
+            "photo addr"
+            "photo btn";
+        column-gap: 1.25rem;
+    }
+}

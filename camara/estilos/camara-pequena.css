@@ -621,3 +621,156 @@ footer {
 .submission-summary p:last-child {
     margin-bottom: 0;
 }
+
+/* =========================================================
+   Página Sobre (localStorage, Panorama e Áreas de Grade Nomeadas)
+   ========================================================= */
+.visit-banner {
+    background-color: var(--secondary-color);
+    color: #ffffff;
+    padding: 0.85rem 1rem;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    font-weight: 700;
+}
+
+#close-visit-btn {
+    background-color: var(--secondary-color);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    color: #ffffff;
+    padding: 0.2rem 0.55rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.city-overview {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.city-overview h2 {
+    color: var(--primary-color);
+    margin-bottom: 0.6rem;
+    font-size: 1.3rem;
+}
+
+.demographics-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 0.9rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid var(--border-color);
+    font-size: 0.95rem;
+}
+
+/* Layout pequeno (até 640px) */
+.places-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "card1"
+        "card2"
+        "card3"
+        "card4"
+        "card5"
+        "card6"
+        "card7"
+        "card8";
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.places-grid .card-1 { grid-area: card1; }
+.places-grid .card-2 { grid-area: card2; }
+.places-grid .card-3 { grid-area: card3; }
+.places-grid .card-4 { grid-area: card4; }
+.places-grid .card-5 { grid-area: card5; }
+.places-grid .card-6 { grid-area: card6; }
+.places-grid .card-7 { grid-area: card7; }
+.places-grid .card-8 { grid-area: card8; }
+
+.place-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "title"
+        "photo"
+        "desc"
+        "addr"
+        "btn";
+    align-content: start;
+    gap: 0.75rem;
+}
+
+.place-card h2 {
+    grid-area: title;
+    color: var(--primary-color);
+    font-size: 1.2rem;
+    line-height: 1.3;
+}
+
+.place-card figure {
+    grid-area: photo;
+    overflow: hidden;
+    border-radius: 6px;
+    justify-self: center;
+    width: 100%;
+    max-width: 300px;
+}
+
+.place-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.place-card figcaption {
+    position: relative;
+    background-color: var(--card-bg);
+    padding-top: 0.3rem;
+    font-size: 0.75rem;
+}
+
+.place-card address {
+    grid-area: addr;
+    font-style: normal;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.place-card p {
+    grid-area: desc;
+    font-size: 0.95rem;
+}
+
+.learn-more-btn {
+    grid-area: btn;
+    justify-self: start;
+    align-self: end;
+    padding: 0.55rem 1.1rem;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.learn-more-btn:hover {
+    background-color: var(--accent-color);
+}

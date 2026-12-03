@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça Aparecida de Goiânia: dados da cidade, polos industriais e pontos de interesse apresentados pela Câmara de Comércio.">
+    <meta name="author" content="Ivan Luis Freitas de Carvalho">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Sobre Aparecida | Câmara de Comércio de Aparecida">
+    <meta property="og:description" content="Descubra o potencial econômico, cultural e turístico de Aparecida de Goiânia, GO.">
+    <meta property="og:image" content="https://ivancarvalho.github.io/wdd231/camara/imagens/hero.webp">
+    <meta property="og:url" content="https://ivancarvalho.github.io/wdd231/camara/sobre.html">
+    <meta property="og:type" content="website">
+
+    <title>Câmara de Comércio de Aparecida | Sobre a Região</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="imagens/favicon.ico">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Compartilhado -->
+    <link rel="stylesheet" href="estilos/camara-pequena.css">
+    <link rel="stylesheet" href="estilos/camara-grande.css">
+
+    <!-- Módulo JavaScript ES -->
+    <script type="module" src="scripts/sobre.js"></script>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <span class="logo-icon" aria-hidden="true">🏛️</span>
+            <div class="site-title">
+                <span class="brand-name">Aparecida</span>
+                <span class="brand-sub">Câmara de Comércio</span>
+            </div>
+        </div>
+        <button id="menu-btn" aria-label="Abrir menu de navegação">☰</button>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="diretorio.html">Diretório</a></li>
+                <li><a href="associacao.html">Associe-se</a></li>
+                <li><a href="sobre.html" class="active" aria-current="page">Sobre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Mensagem de última visita (localStorage) -->
+        <aside id="visit-banner" class="visit-banner" aria-live="polite">
+            <p id="visit-message"></p>
+            <button type="button" id="close-visit-btn" aria-label="Fechar mensagem">✕</button>
+        </aside>
+
+        <h1>Descubra Aparecida de Goiânia</h1>
+
+        <section class="city-overview">
+            <h2>Um dos Maiores Polos Econômicos de Goiás</h2>
+            <p>Localizada na Região Metropolitana de Goiânia, <strong>Aparecida de Goiânia</strong> destaca-se pelo crescimento acelerado, localização logística privilegiada às margens da BR-153 e ambiente favorável ao empreendedorismo.</p>
+            <div class="demographics-bar">
+                <p><strong>População:</strong> 527.796 habitantes (Censo 2022, IBGE)</p>
+                <p><strong>Vocação Econômica:</strong> Indústria, Logística, Comércio e Serviços</p>
+                <p><strong>Polos Industriais:</strong> DIMAG, DAIAG e Polo Empresarial Goiás, entre outros</p>
+            </div>
+        </section>
+
+        <!-- Cartões gerados por scripts/sobre.js -->
+        <div id="places-grid" class="places-grid"></div>
+
+        <dialog id="place-modal" class="membership-modal" aria-labelledby="modal-place-title">
+            <div class="modal-content">
+                <h3 id="modal-place-title">Detalhes do local</h3>
+                <p id="modal-place-address"></p>
+                <p id="modal-place-details"></p>
+                <button type="button" id="close-place-modal" class="modal-close-btn">Fechar</button>
+            </div>
+        </dialog>
+    </main>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-contact">
+                <p><strong>Câmara de Comércio de Aparecida</strong></p>
+                <p>Av. Independência, 1200 - Centro</p>
+                <p>Aparecida de Goiânia, GO</p>
+                <p>contato@camaraaparecida.org.br</p>
+                <p>(62) 3333-0000</p>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/ivancarvalho" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/ivan-luis-freitas-de-carvalho-46660b95/" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+
+            <div class="footer-meta">
+                <p>Projeto de Aula WDD 231</p>
+                <p>Ivan Luis Freitas de Carvalho</p>
+                <p>&copy;<span id="currentyear"></span> Câmara de Comércio de Aparecida</p>
+                <p id="ultimaModificacao"></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
